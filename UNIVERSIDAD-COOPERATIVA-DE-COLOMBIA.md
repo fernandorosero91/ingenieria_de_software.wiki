@@ -1,0 +1,6 @@
+# BIENVENIDOS AL CURSO INGENIERIA DE REQUISITOS
+
+> > ## La ingeniería de requisitos es el arte de dar forma al futuro de un proyecto antes de que nazca. Es el proceso crítico que transforma ideas vagas en un plan de acción concreto y realizable.
+> > ## Como arqueólogos del futuro, los ingenieros de requisitos excavan en las necesidades del cliente, desenterrando detalles cruciales y expectativas ocultas. Es una disciplina que fusiona la psicología con la tecnología, la comunicación con la precisión analítica.
+> > ## Esta rama de la ingeniería actúa como un traductor universal, convirtiendo los deseos del cliente en un lenguaje que los desarrolladores, diseñadores y gestores de proyectos puedan entender y ejecutar. Combina habilidades de negociación, análisis crítico y previsión para crear una hoja de ruta detallada del proyecto.
+> > ## En esencia, la ingeniería de requisitos es el cimiento invisible pero indispensable de todo proyecto exitoso. Es la brújula que guía el desarrollo, asegurando que el producto final no solo funcione, sino que realmente cumpla su propósito y supere las expectativas.
