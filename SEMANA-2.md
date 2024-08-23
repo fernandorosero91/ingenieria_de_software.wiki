@@ -9,3 +9,7 @@
 
 ## Valores proporcionados
 ![valores_proporcionados_algoritmo drawio](https://github.com/user-attachments/assets/947cf554-89ab-42a5-9a55-f7db63d6a1d3)
+
+
+![image](https://github.com/user-attachments/assets/fdb7c176-411e-4662-ae5e-86dc16f1deab)
+
