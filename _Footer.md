@@ -1,1 +1,1 @@
-Todos los derechos
+Recolección y análisis de requerimientos de software
