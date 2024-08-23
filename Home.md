@@ -1,1 +1,1 @@
-Welcome to the ingenieria_de_software wiki!
+![image](https://github.com/user-attachments/assets/0c82b0a5-16ef-480a-86d3-a9c0f28cd258)
