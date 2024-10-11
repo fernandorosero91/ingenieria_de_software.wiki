@@ -207,6 +207,10 @@ Dependencias de bases de datos: La aplicación utilizará una base de datos, com
 
 # 3. Requisitos de interfaces externas
 ## 3.1. Interfaces de usuario
+### 3.1.1. Inicio de la pagina
+
+![image](https://github.com/user-attachments/assets/e502b2ce-028d-48a4-b22f-2f5d5fb05719)
+
 
 ***
 ## 3.2. Interfaces de hardware
