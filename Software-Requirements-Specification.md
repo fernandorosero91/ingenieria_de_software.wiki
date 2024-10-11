@@ -1,8 +1,8 @@
 # 1. Introduccion
 
 ## 1.1. Proposito
-<html>
-Este documento describe los requisitos de software para una aplicación de redes profesionales, diseñada para facilitar la interacción entre usuarios y empresas. El sistema permitirá a los usuarios crear y gestionar perfiles profesionales, enviar y recibir mensajes, compartir contenido multimedia, y postularse a ofertas de empleo. Además, incluirá funcionalidades para la publicación y gestión de vacantes por parte de las empresas, así como la capacidad de conectar usuarios mediante solicitudes de conexión. El objetivo es proporcionar una plataforma segura, escalable y eficiente que fomente el crecimiento profesional y el reclutamiento en diversos sectores </html>
+
+Este documento describe los requisitos de software para una aplicación de redes profesionales, diseñada para facilitar la interacción entre usuarios y empresas. El sistema permitirá a los usuarios crear y gestionar perfiles profesionales, enviar y recibir mensajes, compartir contenido multimedia, y postularse a ofertas de empleo. Además, incluirá funcionalidades para la publicación y gestión de vacantes por parte de las empresas, así como la capacidad de conectar usuarios mediante solicitudes de conexión. El objetivo es proporcionar una plataforma segura, escalable y eficiente que fomente el crecimiento profesional y el reclutamiento en diversos sectores 
 
 ## 1.2. Convenciones del documento
 No aplica
@@ -17,16 +17,13 @@ El sistema tiene como objetivo proporcionar una plataforma robusta para la creac
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
-
 <head>
-
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
 <link id=Main-File rel=Main-File
 href="file:///C:/Users/FERNAN~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/FERNAN~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
 <!--table
 	{mso-displayed-decimal-separator:"\,";
 	mso-displayed-thousand-separator:"\.";}
@@ -66,9 +63,9 @@ td
 
 <body link="#467886" vlink="#96607D">
 
-
-RQ-001 | Crear perfil de usuario
+No | Nombre
 -- | --
+RQ-001 | Crear perfil de usuario
 RQ-002 | Autenticacion de usuarios
 RQ-003 | Recuperacion de contraseñas
 RQ-004 | Editar perfil profesional
@@ -121,10 +118,12 @@ RQ-051 | Importar datos de plataformas de terceros
 RQ-052 | Compartir perfiles con otras redes sociales
 RQ-053 | Compartir contenido en otras redes sociales
 RQ-054 | Configurar notificaciones
-
-
 </body>
-
 </html>
 
+## 1.5. Referencias
+ISO/IEC 25010:2011 – Sistemas y software de ingeniería – Modelos de calidad
 
+# 2. Descripcion general
+## 2.1. Perspectiva del producto
+El producto se concibe como una plataforma en línea donde los usuarios pueden crear y gestionar redes profesionales. Se diferenciará de otras plataformas al proporcionar integración con redes sociales existentes y herramientas avanzadas para el seguimiento de procesos de selección.
