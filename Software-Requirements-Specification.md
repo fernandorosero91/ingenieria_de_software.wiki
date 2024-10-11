@@ -207,3 +207,9 @@ Dependencias de bases de datos: La aplicación utilizará una base de datos, com
 
 # 3. Requisitos de interfaces externas
 ## 3.1. Interfaces de usuario
+
+***
+## 3.2. Interfaces de hardware
+No aplica en este contexto ya que el sistema está basado en la web
+
+***
