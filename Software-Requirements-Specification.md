@@ -122,7 +122,7 @@ RQ-053 | Compartir contenido en otras redes sociales
 RQ-054 | Configurar notificaciones
 </body>
 </html>
-***
+
 ## 1.5. Referencias
 ISO/IEC 25010:2011 – Sistemas y software de ingeniería – Modelos de calidad
 ***
@@ -149,7 +149,38 @@ Las principales funciones que se implementarán en el sistema son:
 ![DiagramaClasesRedesProfesionales](https://github.com/user-attachments/assets/3e6184fb-500d-44b0-b2cd-3130c97e0c90)
 
 ***
+## 2.3. Clases y características de los usuarios
 
+Habrá dos tipos principales de usuarios:
 
+* Individuos (personas): Profesionales que buscan conectarse, compartir contenido y postularse a empleos.
+* Empresas (Representante legal o persona encargada del registro): Organizaciones que desean gestionar su presencia en línea y publicar vacantes de empleo.
 
+***
+## 2.4. Entorno operativo
+El sistema operará en navegadores web modernos, compatible tanto en dispositivos móviles como en escritorio. Requiere soporte de tecnologías como HTML5, CSS3, JavaScript y un entorno de servidor con capacidad para manejar grandes volúmenes de datos.
+***
+## 2.5. Restricciones de diseño e implementación
+El sistema se desarrollará utilizando Python con el framework Django para el backend, y html y css para el frontend. Las bases de datos se gestionarán en SQLite y la autenticación de usuarios utilizará se realizara  a través de Google y Facebook.
+***
+## 2.6. Documentación del usuario
+La documentación del usuario incluirá varios componentes que ayudarán a los usuarios a entender y utilizar eficientemente la aplicación de redes profesionales. Los elementos de la documentación serán los siguientes:
+
+### Manual del Usuario: 
+Un documento detallado que guiará a los usuarios a través de todas las funcionalidades de la aplicación, incluyendo la creación de perfiles, envío de mensajes, gestión de conexiones, y publicación de contenido. Este manual incluirá capturas de pantalla y ejemplos prácticos para facilitar la comprensión.
+
+### Guías Rápidas: 
+Documentos concisos que resumirán las tareas más comunes, permitiendo a los usuarios acceder rápidamente a la información necesaria sin tener que leer el manual completo.
+
+### Tutoriales en Línea: 
+Videos cortos y tutoriales interactivos que mostrarán paso a paso cómo realizar tareas específicas dentro de la aplicación. Estos recursos estarán disponibles en la plataforma y en el sitio web del proyecto.
+
+### FAQs (Preguntas Frecuentes): Una sección que abordará las preguntas más comunes que los usuarios pueden tener sobre el uso de la aplicación, así como problemas frecuentes y sus soluciones.
+
+### Soporte Técnico: 
+Información sobre cómo los usuarios pueden contactar al soporte técnico en caso de encontrar problemas o tener dudas. Esto incluirá un correo electrónico de contacto, un número de teléfono, y posiblemente un sistema de tickets para solicitudes de asistencia.
+
+La documentación se proporcionará en formato digital, accesible a través de la aplicación y en el sitio web, para asegurar que todos los usuarios tengan fácil acceso a la información necesaria.
+
+***
 
