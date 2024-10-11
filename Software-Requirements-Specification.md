@@ -175,7 +175,8 @@ Documentos concisos que resumirán las tareas más comunes, permitiendo a los us
 ### Tutoriales en Línea: 
 Videos cortos y tutoriales interactivos que mostrarán paso a paso cómo realizar tareas específicas dentro de la aplicación. Estos recursos estarán disponibles en la plataforma y en el sitio web del proyecto.
 
-### FAQs (Preguntas Frecuentes): Una sección que abordará las preguntas más comunes que los usuarios pueden tener sobre el uso de la aplicación, así como problemas frecuentes y sus soluciones.
+### FAQs (Preguntas Frecuentes): 
+Una sección que abordará las preguntas más comunes que los usuarios pueden tener sobre el uso de la aplicación, así como problemas frecuentes y sus soluciones.
 
 ### Soporte Técnico: 
 Información sobre cómo los usuarios pueden contactar al soporte técnico en caso de encontrar problemas o tener dudas. Esto incluirá un correo electrónico de contacto, un número de teléfono, y posiblemente un sistema de tickets para solicitudes de asistencia.
@@ -201,3 +202,5 @@ Esta sección identifica las suposiciones y dependencias que pueden afectar el d
 Dependencias de bases de datos: La aplicación utilizará una base de datos, como SQLite, que deberá estar correctamente configurada y mantenida para garantizar la integridad y disponibilidad de los datos.
 
 * También se dependerá de bibliotecas y frameworks específicos, como Django para el backend y Html y css para el frontend, lo que implica que el equipo de desarrollo debe tener experiencia en estas tecnologías.
+
+***
