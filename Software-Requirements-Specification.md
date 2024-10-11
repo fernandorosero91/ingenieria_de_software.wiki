@@ -5,3 +5,9 @@ Este documento describe los requisitos de software para una aplicación de redes
 
 ## 1.2. Convenciones del documento
 No aplica
+
+## 1.3. Audiencia y sugerencias de lectura
+Esta SRS está destinada a desarrolladores de software, gestores de proyectos, evaluadores, clientes finales y otros interesados en el proyecto.
+
+## 1.4. Alcance del producto 
+El sistema tiene como objetivo proporcionar una plataforma robusta para la creación de redes profesionales, permitiendo a los usuarios (individuos y empresas) crear perfiles, conectarse con otros, publicar contenido, postularse a empleos y comunicarse con su red.
