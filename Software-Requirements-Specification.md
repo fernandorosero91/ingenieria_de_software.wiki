@@ -11,3 +11,121 @@ Esta SRS está destinada a desarrolladores de software, gestores de proyectos, e
 
 ## 1.4. Alcance del producto 
 El sistema tiene como objetivo proporcionar una plataforma robusta para la creación de redes profesionales, permitiendo a los usuarios (individuos y empresas) crear perfiles, conectarse con otros, publicar contenido, postularse a empleos y comunicarse con su red.
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/FERNAN~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/FERNAN~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+RQ-001 | Crear perfil de usuario
+-- | --
+RQ-002 | Autenticacion de usuarios
+RQ-003 | Recuperacion de contraseñas
+RQ-004 | Editar perfil profesional
+RQ-005 | Eliminar perfil
+RQ-006 | Subir foto de perfil
+RQ-007 | Actualizar foto de perfil
+RQ-008 | Eliminar foto de perfil
+RQ-009 | Subir banner profesional
+RQ-010 | Editar banner profesional
+RQ-011 | Eliminar banner profesional
+RQ-012 | Ajuste de privacidad de perfil
+RQ-013 | Enviar solicitudes de conexión
+RQ-014 | Recibir solicitudes de conexión
+RQ-015 | Aceptar conexión
+RQ-016 | Bloquear conexión
+RQ-017 | Eliminar conexión
+RQ-018 | Enviar mensajes
+RQ-019 | Recibir mensajes
+RQ-020 | Editar mensajes
+RQ-021 | Eliminar mensajes
+RQ-022 | Mensajes temporales
+RQ-023 | Notificacion de solicitudes
+RQ-024 | Notificaciones de mensajes
+RQ-025 | Notificaciones de actualizaciones
+RQ-027 | Crear actualizaciones de estados
+RQ-028 | Editar estados de usuario
+RQ-029 | Eliminar estados de usuario
+RQ-030 | Crear articulos
+RQ-031 | Editar articulos
+RQ-032 | Eliminar articulos
+RQ-033 | Compartir contenido multimedia
+RQ-034 | Editar contenido multimedia
+RQ-035 | Eliminar contenido multimedia
+RQ-036 | Dar me gusta
+RQ-037 | Quitar me gusta
+RQ-038 | Escribir comentario a publicaciones
+RQ-039 | Editar comentario a publicaciones
+RQ-040 | Eliminar comentario a publicaciones
+RQ-041 | Opcion de busqueda
+RQ-042 | Filtrar datos buscados
+RQ-043 | Eliminar historial de busqueda
+RQ-044 | Crea ofertas de empleo
+RQ-045 | Postulacion ofertas de empleo
+RQ-046 | Editar ofertas de empleo
+RQ-047 | Eliminar ofertas de empleo
+RQ-048 | Permitir seguimiento del proceso de selección
+RQ-049 | Dar finalizado el proceso de ofertas de empleo
+RQ-050 | Consulta de postulaciones
+RQ-051 | Importar datos de plataformas de terceros
+RQ-052 | Compartir perfiles con otras redes sociales
+RQ-053 | Compartir contenido en otras redes sociales
+RQ-054 | Configurar notificaciones
+
+
+
+</body>
+
+</html>
+
+
