@@ -1,7 +1,8 @@
 # 1. Introduccion
 
 ## 1.1. Proposito
-Este documento describe los requisitos de software para una aplicación de redes profesionales, diseñada para facilitar la interacción entre usuarios y empresas. El sistema permitirá a los usuarios crear y gestionar perfiles profesionales, enviar y recibir mensajes, compartir contenido multimedia, y postularse a ofertas de empleo. Además, incluirá funcionalidades para la publicación y gestión de vacantes por parte de las empresas, así como la capacidad de conectar usuarios mediante solicitudes de conexión. El objetivo es proporcionar una plataforma segura, escalable y eficiente que fomente el crecimiento profesional y el reclutamiento en diversos sectores
+<html>
+Este documento describe los requisitos de software para una aplicación de redes profesionales, diseñada para facilitar la interacción entre usuarios y empresas. El sistema permitirá a los usuarios crear y gestionar perfiles profesionales, enviar y recibir mensajes, compartir contenido multimedia, y postularse a ofertas de empleo. Además, incluirá funcionalidades para la publicación y gestión de vacantes por parte de las empresas, así como la capacidad de conectar usuarios mediante solicitudes de conexión. El objetivo es proporcionar una plataforma segura, escalable y eficiente que fomente el crecimiento profesional y el reclutamiento en diversos sectores </html>
 
 ## 1.2. Convenciones del documento
 No aplica
@@ -25,7 +26,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/FERNAN~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/FERNAN~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\,";
 	mso-displayed-thousand-separator:"\.";}
@@ -61,7 +62,6 @@ td
 	white-space:nowrap;
 	mso-rotate:0;}
 -->
-</style>
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -121,7 +121,6 @@ RQ-051 | Importar datos de plataformas de terceros
 RQ-052 | Compartir perfiles con otras redes sociales
 RQ-053 | Compartir contenido en otras redes sociales
 RQ-054 | Configurar notificaciones
-
 
 
 </body>
