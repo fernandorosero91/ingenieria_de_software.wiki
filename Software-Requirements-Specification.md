@@ -204,3 +204,6 @@ Dependencias de bases de datos: La aplicación utilizará una base de datos, com
 * También se dependerá de bibliotecas y frameworks específicos, como Django para el backend y Html y css para el frontend, lo que implica que el equipo de desarrollo debe tener experiencia en estas tecnologías.
 
 ***
+
+# 3. Requisitos de interfaces externas
+## 3.1. Interfaces de usuario
