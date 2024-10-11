@@ -127,3 +127,10 @@ ISO/IEC 25010:2011 – Sistemas y software de ingeniería – Modelos de calidad
 # 2. Descripcion general
 ## 2.1. Perspectiva del producto
 El producto se concibe como una plataforma en línea donde los usuarios pueden crear y gestionar redes profesionales. Se diferenciará de otras plataformas al proporcionar integración con redes sociales existentes y herramientas avanzadas para el seguimiento de procesos de selección.
+### Diagrama de contexto usuario
+![image](https://github.com/user-attachments/assets/623c7c39-8ade-4908-8866-e16c7a37c2ca)
+
+### Diagrama de contexto empresa
+![image](https://github.com/user-attachments/assets/4f4d75a9-b1b3-4af0-b0aa-c2ebfb4d0df5)
+
+
