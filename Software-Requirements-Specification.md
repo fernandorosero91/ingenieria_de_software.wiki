@@ -211,6 +211,15 @@ Dependencias de bases de datos: La aplicación utilizará una base de datos, com
 
 ![image](https://github.com/user-attachments/assets/e502b2ce-028d-48a4-b22f-2f5d5fb05719)
 
+### 3.1.2 Inicio de sesión
+
+![image](https://github.com/user-attachments/assets/d0612a27-a3c8-47c2-ac65-f033b7687588)
+
+### 3.1.3 Formulario de registro
+
+![image](https://github.com/user-attachments/assets/38b390a2-97cc-44f4-ad36-657ec5b91acd)
+
+
 
 ***
 ## 3.2. Interfaces de hardware
