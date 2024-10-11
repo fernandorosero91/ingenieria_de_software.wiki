@@ -184,3 +184,20 @@ La documentación se proporcionará en formato digital, accesible a través de l
 
 ***
 
+## 2.7. Suposiciones y dependencias
+Esta sección identifica las suposiciones y dependencias que pueden afectar el desarrollo y la implementación de la aplicación de redes profesionales.
+
+### Suposiciones:
+
+* Se asume que los usuarios tienen acceso a Internet y dispositivos compatibles (computadoras, tabletas o teléfonos inteligentes) para utilizar la aplicación.
+* Se supone que los usuarios tienen conocimientos básicos de tecnología y redes sociales, lo que les permitirá navegar y utilizar la aplicación con facilidad.
+* Se espera que las empresas interesadas en publicar ofertas de empleo tengan un proceso de reclutamiento y selección establecido que complementará el uso de la plataforma.
+
+### Dependencias:
+
+* La aplicación dependerá de servicios de terceros para la autenticación de usuarios, como Google y Facebook, lo que implica que su funcionamiento puede verse afectado por cambios en las API de estos servicios.
+
+* Se requiere un servidor backend robusto y escalable para manejar la carga de usuarios y datos, así como para garantizar un rendimiento adecuado.
+Dependencias de bases de datos: La aplicación utilizará una base de datos, como SQLite, que deberá estar correctamente configurada y mantenida para garantizar la integridad y disponibilidad de los datos.
+
+* También se dependerá de bibliotecas y frameworks específicos, como Django para el backend y Html y css para el frontend, lo que implica que el equipo de desarrollo debe tener experiencia en estas tecnologías.
