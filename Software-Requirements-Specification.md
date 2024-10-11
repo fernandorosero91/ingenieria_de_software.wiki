@@ -1,15 +1,17 @@
 # 1. Introduccion
-
+***
 ## 1.1. Proposito
 
 Este documento describe los requisitos de software para una aplicación de redes profesionales, diseñada para facilitar la interacción entre usuarios y empresas. El sistema permitirá a los usuarios crear y gestionar perfiles profesionales, enviar y recibir mensajes, compartir contenido multimedia, y postularse a ofertas de empleo. Además, incluirá funcionalidades para la publicación y gestión de vacantes por parte de las empresas, así como la capacidad de conectar usuarios mediante solicitudes de conexión. El objetivo es proporcionar una plataforma segura, escalable y eficiente que fomente el crecimiento profesional y el reclutamiento en diversos sectores 
 
+***
+
 ## 1.2. Convenciones del documento
 No aplica
-
+***
 ## 1.3. Audiencia y sugerencias de lectura
 Esta SRS está destinada a desarrolladores de software, gestores de proyectos, evaluadores, clientes finales y otros interesados en el proyecto.
-
+***
 ## 1.4. Alcance del producto 
 El sistema tiene como objetivo proporcionar una plataforma robusta para la creación de redes profesionales, permitiendo a los usuarios (individuos y empresas) crear perfiles, conectarse con otros, publicar contenido, postularse a empleos y comunicarse con su red.
 
@@ -120,17 +122,34 @@ RQ-053 | Compartir contenido en otras redes sociales
 RQ-054 | Configurar notificaciones
 </body>
 </html>
-
+***
 ## 1.5. Referencias
 ISO/IEC 25010:2011 – Sistemas y software de ingeniería – Modelos de calidad
-
+***
 # 2. Descripcion general
 ## 2.1. Perspectiva del producto
 El producto se concibe como una plataforma en línea donde los usuarios pueden crear y gestionar redes profesionales. Se diferenciará de otras plataformas al proporcionar integración con redes sociales existentes y herramientas avanzadas para el seguimiento de procesos de selección.
-### 2.1.1 Diagrama de contexto usuario
-![image](https://github.com/user-attachments/assets/623c7c39-8ade-4908-8866-e16c7a37c2ca)
 
+### 2.1.1 Diagrama de contexto usuario
+![Diagrama De Contexto (1)](https://github.com/user-attachments/assets/2b54d3e5-cf32-4e55-bd00-0fdf25321872)
+***
 ### 2.1.2 Diagrama de contexto empresa
-![image](https://github.com/user-attachments/assets/4f4d75a9-b1b3-4af0-b0aa-c2ebfb4d0df5)
+![Diagrama De Contexto](https://github.com/user-attachments/assets/38cf34b1-62fc-42bb-b43b-dcc1ae9588cc)
+***
+## 2.2. Funciones del producto
+Las principales funciones que se implementarán en el sistema son:
+* Creación, edición y eliminación de perfiles de usuarios y empresas.
+* Envío y recepción de mensajes.
+* Gestión de conexiones profesionales.
+* Publicación y postulación de ofertas de empleo.
+* Compartir contenido multimedia y actualizaciones de estado.
+
+### 2.2.1. Diagrama de clases Redes profesionales 
+
+![DiagramaClasesRedesProfesionales](https://github.com/user-attachments/assets/3e6184fb-500d-44b0-b2cd-3130c97e0c90)
+
+***
+
+
 
 
