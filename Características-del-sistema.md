@@ -1,0 +1,1 @@
+# 4. Características del sistema
